@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://karoptimus.com"><b>karoptimus.com</b></a> &nbsp;·&nbsp;
-  <a href="mailto:hello@karoptimus.com">hello@karoptimus.com</a> &nbsp;·&nbsp;
+  <a href="mailto:legacybuilderkarthik@gmail.com">legacybuilderkarthik@gmail.com</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/themlengineer/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://karoptimus.com/resume.pdf">Résumé (PDF)</a>
 </p>
@@ -51,9 +51,9 @@ Planned tests only catch what someone thought of in advance. I found these throu
 ## Experience
 
 **HCLTech** · Senior Software Engineer · 2022 – present\
-Hardware validation for a hyperscale client's fleet of OCP AI servers.
+Hardware validation of AI server platforms for a large cloud client.
 
-**Wipro** · Developer / Engineer · 2018 – 2022\
+**Wipro** · Project Engineer · 2018 – 2022\
 12+ Python automation scripts that saved the effort of 7+ engineers, and a scripted MuleSoft upgrade across 100+ RHEL servers with no rollbacks.
 
 ---
