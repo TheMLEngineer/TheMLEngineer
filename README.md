@@ -1,38 +1,61 @@
-# Karthikeyan Muthu
+<h1 align="center">Karthikeyan Muthu</h1>
 
-**Senior Software Engineer · Server validation and Python test automation · HCLTech, Chennai**
+<p align="center">
+  <b>Hardware validation engineer · AI server platforms · Python test automation</b><br>
+  Senior Software Engineer at HCLTech · Chennai, India
+</p>
 
-I write the Python automation that validates bare-metal data-centre servers: the tests, the failure triage, and results a hardware team can act on.
+<p align="center">
+  <a href="https://karoptimus.com"><b>karoptimus.com</b></a> &nbsp;·&nbsp;
+  <a href="mailto:hello@karoptimus.com">hello@karoptimus.com</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/themlengineer/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://karoptimus.com/resume.pdf">Résumé (PDF)</a>
+</p>
 
-**Looking for:** senior hardware validation, system validation or test automation roles.
-Chennai, open to Bengaluru and Hyderabad. Notice period 90 days.
+---
 
-[Website](https://karoptimus.com/) · [Résumé (PDF)](https://karoptimus.com/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/themlengineer/)
+I validate OCP bare-metal AI server platforms from **EVT** through **DVT** and **PVT** to the **mass-production handoff**, and I build the Python tests that decide whether a server ships to the fleet.
 
-## What I do at work
+> **Open to:** senior hardware or system validation roles on AI infrastructure\
+> **Location:** Chennai · open to Bengaluru and Hyderabad · **Notice period:** 90 days\
+> **Experience:** 8+ years of Python automation, 4+ in hardware validation
 
-- Design, build and maintain Python test automation that validates bare-metal data-centre servers
-- Write platform-level changes so the tests support different server configurations
-- Run manual and automated tests end to end: scheduling, failure triage, results and dashboards
-- Turn requirements into test changes with hardware, software and QA teams
-- Document tests, defects and procedures for handover
+## Track record
 
-## Projects
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><h3>3</h3>platforms validated through EVT, DVT and PVT to mass production</td>
+    <td align="center" valign="top" width="50%"><h3>1,000+</h3>defects filed in 4 years, 200+ hardware or firmware, each root-caused</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><h3>200+</h3>merged changes to the Python test framework that gates fleet deployment</td>
+    <td align="center" valign="top" width="50%"><h3>50+</h3>systems validated and triaged a month</td>
+  </tr>
+</table>
 
-**[KarOptimus](https://github.com/TheMLEngineer/karoptimus)** checks a Linux machine for silent hardware faults before you run AI on it: processor, memory, graphics card, drive, cooling and network.
-Each of its 71 tests must first catch a fault planted on purpose, or it gives no verdict. Every run can be replayed to the same verdict, byte by byte.
-I designed it. The code was written by Claude, an AI.
+## Faults I caught outside the test plan
 
-**[GPU PCIe link check](https://karoptimus.com/)** loads a GPU and reads its PCIe link speed and width under load, so a link that quietly dropped to fewer lanes is caught.
-On my laptop it held Gen4 x8 in all 36 readings. In simulation it caught all 10 planted link faults. Code by Claude, an AI, run and checked by me.
+Planned tests only catch what someone thought of in advance. I found these through proactive monitoring, root-caused each one and drove it to a fix:
+
+- **CPU:** a performance drop, seen in CoreMark scores
+- **Network:** faulty NIC firmware binaries
+- **Storage:** NVMe drives logging uncorrectable read errors
+- **PCIe:** firmware upgrades that degraded link health
 
 ## Skills
 
-Python · pytest · Linux · Git · CI/CD (GitHub Actions) · PostgreSQL · server hardware (blade and rack) · PCIe · test triage and root-causing
+- **Validation:** hardware lifecycle (EVT, DVT, PVT, MP) · bare-metal server qualification · failure triage and root-cause analysis · regression monitoring · OCP hardware
+- **Hardware:** PCIe link health · NVMe error analysis · NIC firmware · CPU benchmarking (CoreMark) · firmware upgrade validation
+- **Languages and tools:** Python · Bash · SQL · Linux (RHEL, Ubuntu) · Git
 
-## Before HCLTech
+## Experience
 
-**Project Engineer, Wipro** (2018–2022): Python automation for data collection and monitoring; a Python script to migrate Mule ESB 3.8.4 to 3.9.4 on RHEL.
-B.E. Computer Science and Engineering, 2018.
+**HCLTech** · Senior Software Engineer · 2022 – present\
+Hardware validation for a hyperscale client's fleet of OCP AI servers.
 
-<sub>Views and projects here are my own, not my employer's.</sub>
+**Wipro** · Developer / Engineer · 2018 – 2022\
+12+ Python automation scripts that saved the effort of 7+ engineers, and a scripted MuleSoft upgrade across 100+ RHEL servers with no rollbacks.
+
+---
+
+<sub>Client work is confidential, so it isn't in public repositories. Views here are my own, not HCLTech's.</sub>
